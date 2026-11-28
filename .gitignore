@@ -1,0 +1,79 @@
+﻿# Operating systems
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.idea/
+.vs/
+*.swp
+*.swo
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# C / C++
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.exe
+*.pdb
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+
+# C# / .NET
+bin/
+obj/
+*.user
+*.suo
+
+# JavaScript / TypeScript
+node_modules/
+.next/
+.nuxt/
+coverage/
+*.tsbuildinfo
+
+# General build output
+build/
+dist/
+out/
+target/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+
+# Local caches
+.cache/
+.tmp/
+
+# Local documents and conversion results
+/data/
+/output/
+/end_product/
+/tmp/
